@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Specki Password Autofill",
+  "version": "0.1.0",
+  "description": "A Chrome extension that enables password autofill for Specki.",
+  "content_scripts": [
+    {
+      "matches": ["https://specki.cbf-ai.jp/auth/skill/*/login_prompt"], 
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
